@@ -1,39 +1,40 @@
-
-*{
-padding: 0;
-margin: 0;
-width: auto;
-box-sizing: border-box;
-font-family: Arial, Helvetica, sans-serif;
+* {
+    padding: 0;
+    margin: 0;
+    width: auto;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 /* header*/
-nav{
-     display: flex;
+nav {
+    display: flex;
     background: #16120D;
     justify-content: space-between;
     align-items: center;
     padding: 0 30px;
     text-transform: uppercase;
-  
-}
-
-ul{
-        list-style-type: none;
-        display: flex;
-
 
 }
+
+ul {
+    list-style-type: none;
+    display: flex;
+
+
+}
+
 ul li {
-    
-  margin: 10px;
-  padding: 20px;
+
+    margin: 10px;
+    padding: 20px;
 
 }
- ul>li>a{
+
+ul>li>a {
     text-decoration: none;
     color: #9e875a;
- }
+}
 
 
 
@@ -41,16 +42,17 @@ ul li {
 
 
 /*Main*/
-.bg-1{
-background-image: url("./img/background-hurracan.jpg");
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
-height: 90vh;
+.bg-1 {
+    background-image: url("./img/background-hurracan.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
 .st-1 {
     display: flex;
     flex-direction: column;
@@ -70,6 +72,7 @@ height: 90vh;
 section a {
     text-decoration: none;
 }
+
 .bg-2 {
     margin-top: 10px;
     background-image: url("./img/background2.jpg");
@@ -99,14 +102,63 @@ section a {
     text-decoration: none;
 }
 
-.st-1 ,.st-2{
+.st-1,
+.st-2 {
     color: white;
     text-decoration: none;
 }
 
-.st-2{
+.st-2 {
     display: flex;
-justify-content: center;
+    justify-content: center;
 
 }
+
+.galerie {
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 500px);
+    gap: 15px;
+}
+
+.galerie div img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
 /*Main*/
+
+/*footer*/
+footer {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background: #16120D;
+}
+
+.trait-blanc {
+    width: 100%;
+    margin-top: 10px;
+    height: 1px;
+    background: white;
+    justify-content: center;
+}
+
+.footer {
+
+    padding-top: 50px;
+    justify-content: center;
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(1, 200px);
+    gap: 100px;
+    color: white;
+
+}
+
+/*footer*/
