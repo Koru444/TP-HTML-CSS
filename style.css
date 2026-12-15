@@ -47,5 +47,66 @@ background-size: cover;
 background-position: center;
 background-repeat: no-repeat;
 height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.st-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.st-1 h1 {
+    text-transform: uppercase;
+    font-size: 45px;
+}
+
+.st-1 a {
+    text-decoration: none;
+}
+
+section a {
+    text-decoration: none;
+}
+.bg-2 {
+    margin-top: 10px;
+    background-image: url("./img/background2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.st-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.st-2 h1 {
+    text-transform: uppercase;
+    font-size: 45px;
+}
+
+.st-2 a {
+    text-decoration: none;
+}
+
+.st-1 ,.st-2{
+    color: white;
+    text-decoration: none;
+}
+
+.st-2{
+    display: flex;
+justify-content: center;
+
 }
 /*Main*/
