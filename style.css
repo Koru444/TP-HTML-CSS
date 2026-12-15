@@ -1,0 +1,51 @@
+
+*{
+padding: 0;
+margin: 0;
+width: auto;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+/* header*/
+nav{
+     display: flex;
+    background: #16120D;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    text-transform: uppercase;
+  
+}
+
+ul{
+        list-style-type: none;
+        display: flex;
+
+
+}
+ul li {
+    
+  margin: 10px;
+  padding: 20px;
+
+}
+ ul>li>a{
+    text-decoration: none;
+    color: #9e875a;
+ }
+
+
+
+/* header*/
+
+
+/*Main*/
+.bg-1{
+background-image: url("./img/background-hurracan.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+height: 90vh;
+}
+/*Main*/
