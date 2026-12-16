@@ -76,6 +76,8 @@ section a {
 .bg-2 {
     margin-top: 10px;
     background-image: url("./img/background2.jpg");
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: multiply;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -125,7 +127,54 @@ section a {
 .galerie div img {
     width: 100%;
     height: 100%;
-    object-fit: cover
+    object-fit: cover;
+}
+.black{
+    
+    color: white;
+}
+.white{
+    color: black;
+}
+
+.white::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0.5);
+    z-index: 1;
+    pointer-events: none;
+}
+
+.black::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+    pointer-events: none;
+}
+.galerie div h3 {
+    position: absolute;
+    z-index: 2;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.galerie div p{
+    position: absolute;
+    z-index: 2;
+    text-align: center;
+}
+.galerie div {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.white img {
+      background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: multiply;
 }
 
 /*Main*/
@@ -141,7 +190,7 @@ footer {
 }
 
 .trait-blanc {
-    width: 100%;
+    width: 70%;
     margin-top: 10px;
     height: 1px;
     background: white;
@@ -162,3 +211,72 @@ footer {
 }
 
 /*footer*/
+
+
+/*responsive*/
+    @media (max-width: 768px) {
+*{}
+  .galerie div h3 {
+    position: absolute;
+    z-index: 2;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.galerie div p{
+    position: absolute;
+    z-index: 2;
+    text-align: center;
+}
+.galerie div {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+    .content {grid-area: 2 / span 4;}
+    .galerie {
+        margin-top: 15px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 500px);
+        gap: 15px;
+    }  .footer {grid-area: 3 / span 6;}
+
+}
+
+   @media (max-width: 425px) {
+
+    nav {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 80px auto;
+        justify-items: center;
+        align-items: center;
+        gap: 10px;
+    }
+    .content {grid-area: 2 / span 4;}
+    
+    .galerie {
+        margin-top: 15px;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(6, 500px);
+        gap: 15px;
+    } .footer {
+
+    padding-top: 50px;
+    justify-content: center;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 200px);
+    gap: 100px;
+    color: white;
+
+}
+
+
+}
+
+/*responsive*/
