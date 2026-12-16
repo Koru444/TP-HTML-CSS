@@ -152,7 +152,7 @@ footer {
 
     padding-top: 50px;
     justify-content: center;
-    width: 80%;
+    width: 100%;
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     grid-template-rows: repeat(1, 200px);
