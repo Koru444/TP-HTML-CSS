@@ -215,12 +215,18 @@ footer {
 
 /*responsive*/
     @media (max-width: 768px) {
-*{}
+        ul{
+            flex-wrap: wrap;
+            
+        }
+        ul li{display: flex ;
+        }
+
   .galerie div h3 {
     position: absolute;
     z-index: 2;
     text-align: center;
-    margin-bottom: 40px;
+    margin-bottom: 60px;
 }
 .galerie div p{
     position: absolute;
@@ -241,19 +247,16 @@ footer {
         grid-template-columns: repeat(2, 1fr);
         grid-template-rows: repeat(3, 500px);
         gap: 15px;
-    }  .footer {grid-area: 3 / span 6;}
+    }  .footer {gap: 20px;}
 
 }
 
    @media (max-width: 425px) {
+    nav{
+      flex-wrap: wrap;
+            
 
-    nav {
-        display: grid;
-        grid-template-columns: 1fr;
-        grid-template-rows: 80px auto;
-        justify-items: center;
-        align-items: center;
-        gap: 10px;
+
     }
     .content {grid-area: 2 / span 4;}
     
@@ -269,7 +272,7 @@ footer {
     justify-content: center;
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(1, 1fr);
     grid-template-rows: repeat(4, 200px);
     gap: 100px;
     color: white;
