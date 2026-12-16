@@ -109,7 +109,10 @@ section a {
     color: white;
     text-decoration: none;
 }
-
+.st-1 h1,
+.st-2 h1 {
+    text-align: center;
+}
 .st-2 {
     display: flex;
     justify-content: center;
@@ -215,12 +218,15 @@ footer {
 
 /*responsive*/
     @media (max-width: 768px) {
-        ul{
-            flex-wrap: wrap;
-            
-        }
-        ul li{display: flex ;
-        }
+        nav ul {
+            display: grid;
+            grid-template-columns: 3,1fr;
+            text-align: center
+        };
+        .bg-1,.bg-2{
+        height:  70vh;
+    }
+        
 
   .galerie div h3 {
     position: absolute;
@@ -255,7 +261,15 @@ footer {
     nav{
       flex-wrap: wrap;
             
-
+    .bg-1,.bg-2{
+        height:  70vh;
+    }
+    ul{
+            flex-wrap: wrap;
+            
+        }
+        ul li{display: flex ;
+        }
 
     }
     .content {grid-area: 2 / span 4;}
